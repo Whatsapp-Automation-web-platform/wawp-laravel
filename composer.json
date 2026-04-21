@@ -1,0 +1,30 @@
+{
+    "name": "wawp/laravel",
+    "description": "Laravel Wrapper for Wawp SDKContent",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Wawp",
+            "email": "support@wawp.net"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "wawp/sdk-php": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wawp\\Laravel\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Wawp\\Laravel\\WawpServiceProvider"
+            ],
+            "aliases": {
+                "Wawp": "Wawp\\Laravel\\Facades\\Wawp"
+            }
+        }
+    }
+}
